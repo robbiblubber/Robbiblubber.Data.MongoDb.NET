@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Robbiblubber.Data.MongoDb/Robbiblubber.Data.MongoDb.csproj" />
+  <Project Path="Robbiblubber.Data.MongoDb.JavaScript/Robbiblubber.Data.MongoDb.JavaScript.csproj" />
+  <Project Path="Robbiblubber.Data.MongoDb.Sql/Robbiblubber.Data.MongoDb.Sql.csproj" />
+  <Project Path="Robbiblubber.Data.MongoDb.Samples.Shell/Robbiblubber.Data.MongoDb.Samples.Shell.csproj" />
+  <Project Path="Robbiblubber.Data.MongoDb.UnitTests/Robbiblubber.Data.MongoDb.UnitTests.csproj" />
+</Solution>
