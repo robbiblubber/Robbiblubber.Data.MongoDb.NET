@@ -8,6 +8,7 @@
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <GenerateDocumentationFile>True</GenerateDocumentationFile>
+    
   </PropertyGroup>
 
   <ItemGroup>
