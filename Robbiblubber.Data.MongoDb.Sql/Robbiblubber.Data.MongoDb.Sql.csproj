@@ -9,6 +9,21 @@
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <GenerateDocumentationFile>True</GenerateDocumentationFile>
+    <Title>robbiblubber.org ADO.NET provider for MongoDB SQL Extensions</Title>
+    <Version>2.0.2</Version>
+    <Authors>Alexander Lang</Authors>
+    <Company>robbiblubber.org</Company>
+    <Product>robbiblubber.org MongoDB Data Libraries</Product>
+    <Description>The library provides SQL support for the robbiblubber.org MongoDB ADO.NET provider.</Description>
+    <Copyright>© 2026 robbiblubber.org</Copyright>
+    <PackageProjectUrl>https://robbiblubber.org/en/projects/mongodb/</PackageProjectUrl>
+    <PackageIcon>nuget_robbiblubber.png</PackageIcon>
+    <PackageReadmeFile>readme.md</PackageReadmeFile>
+    <RepositoryUrl>https://github.com/robbiblubber/Robbiblubber.Data.MongoDb.NET</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>MongoDB; ADO.NET; SQL</PackageTags>
+    <PackageLicenseFile>license.txt</PackageLicenseFile>
+    <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
     
   </PropertyGroup>
 
@@ -22,6 +37,21 @@
 
   <ItemGroup>
     <InternalsVisibleTo Include="Robbiblubber.Data.MongoDb.UnitTests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="license.txt">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+    <None Include="readme.md">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+    <None Include="nuget_robbiblubber.png">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
   </ItemGroup>
 
 </Project>
