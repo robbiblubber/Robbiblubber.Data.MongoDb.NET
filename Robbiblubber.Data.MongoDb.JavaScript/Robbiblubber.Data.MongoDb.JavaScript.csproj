@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <RootNamespace>Robbiblubber.Data.MongoDb.JavaScript</RootNamespace>
@@ -9,7 +9,7 @@
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <GenerateDocumentationFile>True</GenerateDocumentationFile>
     <Title>robbiblubber.org ADO.NET provider for MongoDB JavaScript Extensions</Title>
-    <Version>2.0.2</Version>
+    <Version>2.0.4</Version>
     <Authors>Alexander Lang</Authors>
     <Company>robbiblubber.org</Company>
     <Product>robbiblubber.org MongoDB Data Libraries</Product>
